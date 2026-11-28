@@ -1372,3 +1372,61 @@ button {
     height: 200px;
   }
 }
+
+/* ── Loading Overlay & Error State ── */
+.loading-overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--bg-primary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: opacity 0.3s ease;
+}
+
+.loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 3px solid var(--border-subtle);
+  border-top-color: var(--accent-cyan);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin-bottom: 16px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.loading-text {
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.error-message {
+  max-width: 500px;
+  margin: 100px auto;
+  padding: 40px;
+  background: var(--bg-card);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+}
+
+.error-message h2 {
+  color: #ef4444;
+  margin-bottom: 12px;
+}
+
+.error-message p {
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+body.no-scroll {
+  overflow: hidden;
+}

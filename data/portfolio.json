@@ -1,0 +1,221 @@
+{
+  "personalInfo": {
+    "firstName": "Rohi",
+    "lastName": "Cubillas",
+    "fullName": "Rohi H. Cubillas",
+    "title": "Backend Developer",
+    "tagline": "I build clean, secure, and scalable backend systems.",
+    "greeting": "Hello, I'm",
+    "profileImage": "IMAGES/534959211_660087687104637_1468931513376034047_n.jpg",
+    "cvLink": "https://1drv.ms/w/c/79f4a8ad88286b7e/IQDwYrwf0R2eTJCDdxmfHnoXAfCmv-08m-3WFRvcvaN639g?e=8F5iVw"
+  },
+  "about": {
+    "motto": "Be weird, and turn that weirdness to your advantage and make it your superpower.",
+    "paragraphs": [
+      "Dedicated and adaptable Backend Developer aiming to gain professional experience while enhancing existing knowledge and abilities. Willing to contribute through strong work ethic, collaboration, and continuous learning. Capable of adjusting to new challenges, developing practical skills, and delivering reliable and quality performance in tech support for organizational objectives. Forever continuing to build integrated systems that are reliable and easy to maintain.",
+      "When I'm not coding, I enjoy walking, reading, and exploring new technologies. I'm always open to exciting projects and opportunities."
+    ],
+    "details": [
+      {
+        "label": "Name",
+        "value": "Rohi Hernandez Cubillas"
+      },
+      {
+        "label": "Email",
+        "value": "rohi.cubillas@carsu.edu.ph"
+      },
+      {
+        "label": "Location",
+        "value": "Butuan City, Philippines"
+      },
+      {
+        "label": "Availability",
+        "value": "Open to Work"
+      }
+    ]
+  },
+  "socialLinks": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/rohicubillas-root",
+      "ariaLabel": "GitHub"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/rohi-cubillas-0a1a13440/",
+      "ariaLabel": "LinkedIn"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://x.com/rohicubillas19",
+      "ariaLabel": "Twitter"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": [
+        {
+          "name": "HTML5",
+          "icon": "https://kinsta.com/wp-content/uploads/2021/03/HTML-5-Badge-Logo.png",
+          "alt": "HTML5 logo"
+        },
+        {
+          "name": "CSS3",
+          "icon": "https://cdn3d.iconscout.com/3d/free/thumb/free-css3-3d-icon-png-download-3640300.png?f=webp",
+          "alt": "CSS3 logo"
+        },
+        {
+          "name": "JavaScript",
+          "icon": "https://static.vecteezy.com/system/resources/previews/027/127/463/non_2x/javascript-logo-javascript-icon-transparent-free-png.png",
+          "alt": "JavaScript logo"
+        }
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        {
+          "name": "C++",
+          "icon": "https://download.logo.wine/logo/C%2B%2B/C%2B%2B-Logo.wine.png",
+          "alt": "C++ logo"
+        },
+        {
+          "name": "PHP",
+          "icon": "https://cdn-icons-png.flaticon.com/512/5968/5968332.png",
+          "alt": "PHP logo"
+        },
+        {
+          "name": "MySQL",
+          "icon": "https://www.svgrepo.com/show/303251/mysql-logo.svg",
+          "alt": "MySQL logo"
+        }
+      ]
+    },
+    {
+      "category": "Tools & Others",
+      "items": [
+        {
+          "name": "Git",
+          "icon": "https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png",
+          "alt": "Git logo"
+        },
+        {
+          "name": "Docker",
+          "icon": "IMAGES/images-removebg-preview.png",
+          "alt": "Docker logo"
+        },
+        {
+          "name": "VS Code",
+          "icon": "https://code.visualstudio.com/assets/images/code-stable.png",
+          "alt": "VS Code logo"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Shopping Website",
+      "description": "A responsive e-commerce website built with modern web technologies, also to help businesses sell their products online.",
+      "image": "https://storage.googleapis.com/mageplaza.com/media/2024/08/26165437/image8-23.png",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": "https://github.com/rohicubillas-root",
+      "category": "web"
+    },
+    {
+      "title": "RESTful API",
+      "description": "A RESTful API built with modern backend technologies, providing seamless integration for web and mobile applications.",
+      "image": "https://apidocjs.com/img/example.png",
+      "technologies": [
+        "C++"
+      ],
+      "link": "https://github.com/rohicubillas-root",
+      "category": "web"
+    },
+    {
+      "title": "Database Management System",
+      "description": "A comprehensive database management system designed for efficient data storage, retrieval, and manipulation using MySQL.",
+      "image": "https://www.freecodecamp.org/news/content/images/2023/01/DATABASE.png",
+      "technologies": [
+        "MySQL"
+      ],
+      "link": "https://github.com/rohicubillas-root",
+      "category": "design"
+    }
+  ],
+  "experience": [
+    {
+      "date": "September 2026 \u2013 Present",
+      "role": "Backend Developer",
+      "company": "DEPARTMENT OF HUMAN COMPUTER INTERACTION",
+      "description": [
+        "Tech Stack: C++, VS Code, PostgreSQL, Docker",
+        "Developed and maintained backend systems for web applications, ensuring high performance and responsiveness.",
+        "Collaborated with frontend developers to integrate user-facing elements with server-side logic.",
+        "Implemented security and data protection measures, including encryption and secure authentication protocols.",
+        "Optimized database queries and improved application performance through code refactoring and profiling."
+      ]
+    },
+    {
+      "date": "August 2026 \u2013 October 2026",
+      "role": "Junior Programmer",
+      "company": "NVIDIA (2 Months Internship)",
+      "description": [
+        "Tech Stack: C++, VS Code, PostgreSQL, Docker",
+        "Accelerated feature development by rapidly mastering NVIDIA's internal codebases and deploying stable C++ solutions within a short 2-month timeframe.",
+        "Designed and optimized complex PostgreSQL database queries, reducing data retrieval latency and improving overall backend service efficiency."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Science in Information Technology",
+      "institution": "Caraga State University - Main Campus",
+      "dates": "2022 \u2013 2026",
+      "description": "Achieved academic excellence and developed strong foundational skills in information technology."
+    },
+    {
+      "degree": "Masters of Science in Information Technology",
+      "institution": "Caraga State University - Main Campus",
+      "dates": "2026 \u2013 Present",
+      "description": "Demonstrating advanced knowledge and skills in information technology."
+    }
+  ],
+  "certifications": [
+    {
+      "title": "CompTIA A+ Certified",
+      "issuer": "CompTIA",
+      "date": "2025",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsL7rSH-Ww2tvt2SIJjJn0KxGNGW_HCi_yXyEO84rMWw&s=10",
+      "alt": "CompTIA A+ certification badge"
+    },
+    {
+      "title": "Certificate in Participation in EGOVPH Hackathon",
+      "issuer": "EGOVPH",
+      "date": "2025",
+      "image": "https://www.yugatech.com/wp-content/uploads/2026/07/36114f59-e0aa-4920-9cd7-612dd0c8d5f4-720x405.webp",
+      "alt": "EGOVPH Hackathon certificate"
+    },
+    {
+      "title": "CISCO Certified Network Associate",
+      "issuer": "CISCO Networking Academy",
+      "date": "2025",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgDCOmATQjk0oZyGWMfgS-SwPk4eqnGqcl-kiUMvhwe5Tc4ngu3yFfArHR&s=10",
+      "alt": "CISCO CCNA certification badge"
+    }
+  ],
+  "contact": {
+    "location": "Butuan City, Philippines",
+    "email": "rohi.cubillas@carsu.edu.ph",
+    "phone": "+64 (969) 737 741"
+  },
+  "footer": {
+    "name": "Rohi Cubillas",
+    "tagline": "Building the web, one line at a time.",
+    "copyright": "Rohi Cubillas. All rights reserved."
+  }
+}
