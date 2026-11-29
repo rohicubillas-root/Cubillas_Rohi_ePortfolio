@@ -2,7 +2,7 @@
 
 ## 👨‍💻 Author
 - **Student Name:** Rohi H. Cubillas
-- **Section:** IT 110 – Final Project
+- **Section:** IT 110-AIBJ1 – Final Project
 - **GitHub Username:** rohicubillas-root
 - **Email:** rohi.cubillas@carsu.edu.ph
 
