@@ -56,5 +56,5 @@ Lastname_Firstname_Section/
 ---
 
 ## 🔗 Links
-- **GitHub Repository:** [https://github.com/rohicubillas-root/PORTFOLIO](https://github.com/rohicubillas-root/PORTFOLIO)
-- **Live GitHub Pages URL:** [https://rohicubillas-root.github.io/PORTFOLIO/](https://rohicubillas-root.github.io/PORTFOLIO/)
+- **GitHub Repository:** [https://github.com/rohicubillas-root/Cubillas_Rohi_ePortfolio](https://github.com/rohicubillas-root/Cubillas_Rohi_ePortfolio)
+- **Live GitHub Pages URL:** [https://rohicubillas-root.github.io/Cubillas_Rohi_ePortfolio/](https://rohicubillas-root.github.io/Cubillas_Rohi_ePortfolio/)
